@@ -1,0 +1,9 @@
+{
+  "name": "Anime Finder Pro",
+  "short_name": "Anime Finder",
+  "description": "Search anime characters, voice actors, appearances, and fan favorites.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101217",
+  "theme_color": "#111822"
+}
